@@ -5,6 +5,10 @@ FotMob 데이터를 이용해 프리미어리그 20팀 전체의 앞으로 7일 
 주요 팀(아스날, 첼시, 맨유, 맨시티, 토트넘, 리버풀)은 팀 상징색 글자로 강조합니다
 (디스코드 ANSI 코드블록이라 PC에서만 색이 보이고 모바일에서는 기본색으로 나옵니다).
 
+> **개인 프로젝트 안내**
+> 이 저장소는 개인이 취미와 학습 목적으로 만든 비상업적 프로젝트입니다.
+> 사업·영리 목적으로 운영하거나 서비스로 제공하지 않으며, FotMob과는 아무런 관련이 없습니다.
+
 ## 명령어
 
 | 명령어 | 설명 |
@@ -16,8 +20,8 @@ FotMob 데이터를 이용해 프리미어리그 20팀 전체의 앞으로 7일 
 ## 설치
 
 ```bash
-git clone <this-repo-url>
-cd fotmob_bot
+git clone https://github.com/Omitss/fotmob-discord-bot.git
+cd fotmob-discord-bot
 pip install -r requirements.txt
 cp .env.example .env   # Windows: copy .env.example .env
 ```
@@ -43,5 +47,6 @@ python bot.py --preview
 ## 주의
 
 - 디스코드 개발자 포털 > Bot 탭에서 **Message Content Intent**를 켜야 합니다.
-- FotMob의 비공식(비문서화) API를 사용합니다. 예고 없이 동작이 바뀌거나 막힐 수 있으며,
-  개인 학습용으로만 사용하세요. FotMob과 관련이 없습니다.
+- FotMob의 비공식(비문서화) API를 사용합니다. 예고 없이 동작이 바뀌거나 막힐 수 있습니다.
+- 개인적인 비상업적 용도로만 만들었습니다. 이 코드를 상업적 목적으로 쓰거나 FotMob 데이터를
+  재배포하지 마세요. 경기 데이터의 권리는 FotMob과 각 권리자에게 있습니다.
